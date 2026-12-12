@@ -2,7 +2,7 @@
 
 Post-quantum security for Robinhood Chain. Every wallet that has sent a transaction has already published its public key; Quintus starts with the keys.
 
-[quintus.cloud](https://quintus.cloud) · [X @quintusvault](https://x.com/quintusvault) · [Code](https://github.com/quintuscloud/quintus) · [quintus-cli](https://github.com/quintuscloud/quintus/pkgs/npm/quintus-cli)
+[quintus.cloud](https://quintus.cloud) · [X @quintusvault](https://x.com/quintusvault) · [Code](https://github.com/quintuscloud/quintus) · [npm quintus-cli](https://www.npmjs.com/package/quintus-cli)
 
 | Tool | What it does | What it never does |
 |---|---|---|
@@ -14,7 +14,7 @@ Post-quantum security for Robinhood Chain. Every wallet that has sent a transact
 **Where it stands**
 
 - Web app live at quintus.cloud: real key derivation, signing, decoding and a live scanner
-- CLI `quintus-cli` on GitHub Packages as `@quintuscloud/quintus-cli`: `scan`, `decode`, `verify`, `keygen`, `derive` (8 tests, including the official BIP-39 vector)
+- CLI on npm, `npx quintus-cli scan <address>` (also on GitHub Packages as `@quintuscloud/quintus-cli`): `scan`, `decode`, `verify`, `keygen`, `derive` (8 tests, including the official BIP-39 vector)
 - Next: the vault contract on Robinhood Chain (key rotation, SLH-DSA recovery, duress lockdown). Then Phase 02, a scoped Guardian agent, and Phase 03, an MCP server
 - Phase 01 engine internally audited. The vault contract is not deployed yet, so signed intents can't be executed on-chain. Nothing here is investment advice
 
